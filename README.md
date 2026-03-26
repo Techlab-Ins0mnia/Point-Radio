@@ -1,9 +1,18 @@
 # 📻 Point Radio
 
-A beautiful, lightweight Android app for streaming Greek internet radio from [point-radio.com](https://point-radio.com/) — Thessaloniki's best internet radio station.
+A beautiful, lightweight Android app for streaming Greek internet radio from Point-Radio — Thessaloniki's best internet radio station.
 
 <p align="center">
-  <img src="screenshots/app_mockup.png" alt="Point Radio App" width="300"/>
+Sponsored an supported from <a href="https://www.green-solar.net/">GREEN SOLAR</a>  —  <a href="https://www.green-solar.gr/">eShop</a>
+</p>
+
+<p align="center">
+<img width="640" height="640" alt="point-radio" src="https://github.com/user-attachments/assets/2acce535-c434-4e6e-aeb9-c39c81b87078" />
+</p>
+
+<p align="center">
+Website :  <a href="https://www.green-solar.net/">https://www.green-solar.net/</a></br>
+eShop : <a href="https://www.green-solar.gr/">https://www.green-solar.gr/</a>
 </p>
 
 ---
@@ -31,12 +40,6 @@ A beautiful, lightweight Android app for streaming Greek internet radio from [po
 1. Clone this repository
 2. Open the project in **Android Studio**
 3. Click **Run ▶** to build and install on your device
-
-```bash
-git clone https://github.com/your-username/point-radio.git
-cd point-radio
-./gradlew assembleDebug
-```
 
 ---
 
@@ -96,7 +99,7 @@ point-radio/
 
 ## 📄 License
 
-This project is proprietary software. © 2026 [Point Radio](https://point-radio.com/). All rights reserved.
+This project is proprietary software. © 2026 [GREEN SOLAR](https://www.green-solar.gr/). All rights reserved.
 
 ---
 
@@ -104,7 +107,11 @@ This project is proprietary software. © 2026 [Point Radio](https://point-radio.
 
 # 📻 Point Radio (Ελληνικά)
 
-Μια όμορφη, ελαφριά εφαρμογή Android για streaming ελληνικού ίντερνετ ραδιοφώνου από το [point-radio.com](https://point-radio.com/) — Το καλύτερο ιντερνετικό ραδιόφωνο Θεσσαλονίκης.
+Μια όμορφη, ελαφριά εφαρμογή Android για streaming ελληνικού ίντερνετ ραδιοφώνου από το Point-Radio — Το καλύτερο ιντερνετικό ραδιόφωνο Θεσσαλονίκης.
+
+<p align="center">
+Χορηγός και υποστηρικτής <a href="https://www.green-solar.net/">GREEN SOLAR</a>  —  <a href="https://www.green-solar.gr/">eShop</a>
+</p>
 
 ---
 
@@ -141,5 +148,7 @@ This project is proprietary software. © 2026 [Point Radio](https://point-radio.
 
 <p align="center">
   Made with ❤️ in Thessaloniki, Greece<br/>
-  <a href="https://point-radio.com/">point-radio.com</a>
+  <a href="https://www.green-solar.gr/">GREEN SOLAR</a>
 </p>
+
+Download and unzip it to your mobile then install the .apk file : [point-radio.apk.zip](https://github.com/user-attachments/files/26288266/point-radio.apk.zip)
