@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Point Radio</string>
+    <string name="welcome_title">Point Radio</string>
+    <string name="welcome_subtitle">Ιντερνετικό Ραδιόφωνο Θεσσαλονίκης</string>
+    <string name="welcome_message">Καλώς ήρθατε στο καλύτερο ελληνικό ίντερνετ ράδιο!\nΔιαλέξτε κανάλι και απολαύστε τη μουσική.</string>
+    <string name="stream_1">Stream 1</string>
+    <string name="stream_2">Stream 2</string>
+    <string name="stream_3">Stream 3</string>
+    <string name="now_playing">▶ Αναπαραγωγή…</string>
+    <string name="buffering">⏳ Φόρτωση…</string>
+    <string name="stopped">Επιλέξτε κανάλι</string>
+    <string name="stop">Σταμάτημα</string>
+    <string name="notification_channel_name">Point Radio Playback</string>
+    <string name="notification_channel_desc">Ειδοποίηση αναπαραγωγής ραδιοφώνου</string>
+</resources>
